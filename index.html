@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090d1b">
+<meta name="theme-color" content="#080b18">
 <title>METMIK | Brain Training Arena</title>
 <style>
-:root{--bg:#090d1b;--panel:#121a2d;--panel2:#19243b;--line:#293653;--text:#f3f6ff;--muted:#aab6d0;--cyan:#51e2ee;--purple:#a78bfa;--gold:#ffd166;--green:#69e6a6;--red:#ff7185}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0%,#20214a 0,transparent 32%),radial-gradient(circle at 100% 20%,#103b4a 0,transparent 28%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh}
-button,input{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:1160px;margin:auto;padding:22px 20px 70px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:25px}.brand{font-weight:1000;font-size:clamp(27px,5vw,40px);letter-spacing:2px;background:linear-gradient(90deg,#fff,var(--cyan),var(--purple));color:transparent;background-clip:text}.tag{color:var(--muted);font-size:11px;letter-spacing:2px}.pill{border:1px solid #31516a;background:#10283a;color:#9cecf2;border-radius:99px;padding:8px 13px;font-size:12px}
-.hero{border:1px solid #344363;border-radius:24px;padding:clamp(22px,4vw,38px);background:linear-gradient(120deg,rgba(72,55,137,.72),rgba(12,70,88,.65)),#151d35;box-shadow:0 18px 55px #0005;position:relative;overflow:hidden}.hero:after{content:"✦";position:absolute;right:7%;top:4%;font-size:120px;color:#ffffff12}.hero h1{font-size:clamp(27px,5vw,46px);line-height:1.08;margin:0 0 12px;max-width:700px}.hero p{color:#d0d9ef;max-width:670px;line-height:1.65;margin:0}.hero strong{color:#a7f5fa}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:30px 0 15px}.section-head h2{margin:0;font-size:20px}.section-head span{font-size:12px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.game{background:linear-gradient(145deg,#18243a,#10182a);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:left;color:var(--text);min-height:145px;transition:.18s;position:relative;overflow:hidden}.game:hover{transform:translateY(-3px);border-color:var(--cyan);box-shadow:0 10px 30px #0005}.game .emoji{font-size:27px}.game h3{font-size:16px;margin:11px 0 5px}.game p{font-size:12px;color:var(--muted);margin:0;line-height:1.5}.game .arrow{position:absolute;right:17px;top:17px;color:var(--cyan);font-size:19px}
-.panel{background:rgba(18,26,45,.94);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,4vw,30px);box-shadow:0 16px 50px #0004}.hidden{display:none!important}.back{background:transparent;color:var(--muted);padding:8px 0;margin-bottom:12px}.back:hover{color:white}.panel h2{margin:0 0 8px;font-size:25px}.sub{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 22px}.choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.choice{border:1px solid #354462;border-radius:16px;padding:20px;background:#17233a;color:white;text-align:left}.choice:hover{border-color:var(--cyan);background:#1d304a}.choice b{display:block;font-size:17px;margin:8px 0}.choice small{color:var(--muted);line-height:1.5}.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.level{padding:19px;border-radius:15px;background:#17233a;color:white;border:1px solid var(--line);text-align:left}.level b{display:block;margin:7px 0}.level small{color:var(--muted)}.level[data-l="Easy"]{border-bottom:3px solid var(--green)}.level[data-l="Moderate"]{border-bottom:3px solid var(--gold)}.level[data-l="Advanced"]{border-bottom:3px solid var(--purple)}
-.toolbar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}.statrow{display:flex;gap:8px;flex-wrap:wrap}.stat{background:#1a2740;border:1px solid #30405f;padding:9px 12px;border-radius:12px;font-size:12px;color:#c8d5ef}.stat b{color:white;margin-left:4px}.progress{height:7px;background:#26334d;border-radius:20px;overflow:hidden;margin:12px 0 22px}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--purple));transition:width .25s}.qbox{background:linear-gradient(145deg,#1b2944,#141d32);border:1px solid #344765;border-radius:19px;padding:clamp(19px,4vw,30px)}.qmeta{color:var(--cyan);font-size:11px;letter-spacing:1.5px;font-weight:800}.question{font-size:clamp(19px,3.5vw,27px);line-height:1.4;font-weight:750;margin:14px 0 22px;white-space:pre-line}.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.opt{background:#253451;color:#f4f6ff;border:1px solid #3b4d6d;border-radius:13px;padding:14px;text-align:left;min-height:54px}.opt:hover{border-color:var(--cyan);background:#2a405f}.opt.correct{background:#124632;border-color:var(--green)}.opt.wrong{background:#542535;border-color:var(--red)}.feedback{margin-top:16px;padding:14px;border-radius:13px;background:#102d2a;border:1px solid #27634d;color:#d8ffeb;line-height:1.5;font-size:14px}.feedback.bad{background:#38202b;border-color:#743a4b;color:#ffe1e6}.entry{display:flex;gap:10px;flex-wrap:wrap}.entry input{flex:1;min-width:170px;background:#0c1425;border:1px solid #435574;color:white;padding:14px;border-radius:12px;outline:none}.entry input:focus{border-color:var(--cyan)}.btn{background:linear-gradient(100deg,#6d5ce7,#258cae);color:white;padding:12px 18px;border-radius:12px;font-weight:800}.btn:disabled{opacity:.45;cursor:not-allowed}.btn.secondary{background:#263550;border:1px solid #40516e}.btn.danger{background:#512536;border:1px solid #884358}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.tiny{color:var(--muted);font-size:12px}.result{text-align:center;padding:18px 0}.medal{font-size:64px}.scorebig{font-size:48px;font-weight:950;color:var(--gold)}.resultcards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}.resultcard{background:#1a2740;border:1px solid var(--line);padding:15px;border-radius:14px}.resultcard b{display:block;font-size:23px;margin-bottom:4px}.resultcard small{color:var(--muted)}.footer{position:fixed;bottom:0;right:0;padding:8px 13px;color:#8995ad;font-size:10px;letter-spacing:.3px;background:#090d1bd9;border-top-left-radius:10px;z-index:5}.note{color:var(--muted);font-size:11px;line-height:1.6;margin-top:20px}
-@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.levels{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}.resultcards{grid-template-columns:1fr 1fr 1fr}}
-@media(max-width:460px){.wrap{padding:15px 13px 60px}.grid{grid-template-columns:1fr 1fr;gap:9px}.game{padding:13px;min-height:140px}.game h3{font-size:14px}.game p{font-size:11px}.choice-grid,.options{grid-template-columns:1fr}.resultcards{gap:6px}.resultcard{padding:10px}.resultcard b{font-size:19px}}
+:root{--bg:#080b18;--panel:#111a30;--panel2:#192743;--line:#304263;--text:#f4f7ff;--muted:#aab8d2;--cyan:#54eaff;--purple:#b18cff;--gold:#ffd166;--green:#65efad;--red:#ff7185}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 12% 0%,#292052 0,transparent 34%),radial-gradient(circle at 100% 18%,#104456 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh}
+button,input{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:1160px;margin:auto;padding:22px 20px 75px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:25px}.brand{font-weight:1000;font-size:clamp(29px,5vw,42px);letter-spacing:3px;background:linear-gradient(90deg,#fff,var(--cyan),var(--purple));color:transparent;background-clip:text}.tag{color:var(--muted);font-size:11px;letter-spacing:2px}.pill{border:1px solid #31516a;background:#10283a;color:#9cecf2;border-radius:99px;padding:9px 14px;font-size:12px;box-shadow:0 0 20px #51e2ee18}
+.hero{border:1px solid #405078;border-radius:25px;padding:clamp(23px,4vw,40px);background:linear-gradient(120deg,rgba(72,55,137,.78),rgba(12,70,88,.72)),#151d35;box-shadow:0 18px 55px #0006;position:relative;overflow:hidden}.hero:after{content:"✦";position:absolute;right:7%;top:2%;font-size:130px;color:#ffffff12}.hero h1{font-size:clamp(28px,5vw,48px);line-height:1.08;margin:0 0 13px;max-width:700px}.hero p{color:#d0d9ef;max-width:670px;line-height:1.65;margin:0}.hero strong{color:#a7f5fa}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:30px 0 15px}.section-head h2{margin:0;font-size:20px}.section-head span{font-size:12px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.game{background:linear-gradient(145deg,#1b2944,#10182a);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:left;color:var(--text);min-height:148px;transition:.2s;position:relative;overflow:hidden}.game:hover{transform:translateY(-4px);border-color:var(--cyan);box-shadow:0 0 24px #51e2ee25,0 12px 30px #0005}.game .emoji{font-size:29px}.game h3{font-size:16px;margin:11px 0 5px}.game p{font-size:12px;color:var(--muted);margin:0;line-height:1.5}.game .arrow{position:absolute;right:17px;top:17px;color:var(--cyan);font-size:19px}
+.panel{background:rgba(17,26,48,.96);border:1px solid var(--line);border-radius:23px;padding:clamp(18px,4vw,30px);box-shadow:0 16px 50px #0005}.hidden{display:none!important}.back{background:transparent;color:var(--muted);padding:8px 0;margin-bottom:12px}.back:hover{color:white}.panel h2{margin:0 0 8px;font-size:25px}.sub{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 22px}.choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.choice{border:1px solid #354462;border-radius:16px;padding:20px;background:#17233a;color:white;text-align:left;transition:.2s}.choice:hover,.level:hover{border-color:var(--cyan);background:#1d304a;transform:translateY(-2px)}.choice b{display:block;font-size:17px;margin:8px 0}.choice small{color:var(--muted);line-height:1.5}.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.level{padding:19px;border-radius:15px;background:#17233a;color:white;border:1px solid var(--line);text-align:left;transition:.2s}.level b{display:block;margin:7px 0}.level small{color:var(--muted)}.level[data-l="Easy"]{border-bottom:3px solid var(--green)}.level[data-l="Moderate"]{border-bottom:3px solid var(--gold)}.level[data-l="Advanced"]{border-bottom:3px solid var(--purple)}
+.toolbar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}.statrow{display:flex;gap:8px;flex-wrap:wrap}.stat{background:#1a2740;border:1px solid #30405f;padding:9px 12px;border-radius:12px;font-size:12px;color:#c8d5ef}.stat b{color:white;margin-left:4px}.progress{height:8px;background:#26334d;border-radius:20px;overflow:hidden;margin:12px 0 22px}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--purple));transition:width .3s;box-shadow:0 0 12px #54eaff88}.qbox{background:linear-gradient(145deg,#1b2944,#141d32);border:1px solid #3b5278;border-radius:20px;padding:clamp(19px,4vw,30px);box-shadow:inset 0 0 30px #54eaff08}.qmeta{color:var(--cyan);font-size:11px;letter-spacing:1.5px;font-weight:800}.question{font-size:clamp(19px,3.5vw,27px);line-height:1.45;font-weight:750;margin:14px 0 22px;white-space:pre-line}.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.opt{display:flex;align-items:flex-start;gap:10px;background:#253451;color:#f4f6ff;border:1px solid #405474;border-radius:14px;padding:15px;text-align:left;min-height:58px;line-height:1.45;transition:.18s}.opt:hover:not(:disabled){border-color:var(--cyan);background:#2a405f;transform:translateY(-2px);box-shadow:0 0 15px #51e2ee18}.opt .letter{display:inline-grid;place-items:center;flex:0 0 27px;height:27px;border-radius:8px;background:#344765;color:var(--cyan);font-weight:900}.opt.correct{background:#124632;border-color:var(--green)}.opt.wrong{background:#542535;border-color:var(--red)}.opt:disabled{cursor:default;opacity:1}.feedback{margin-top:16px;padding:14px;border-radius:13px;background:#102d2a;border:1px solid #27634d;color:#d8ffeb;line-height:1.55;font-size:14px}.feedback.bad{background:#38202b;border-color:#743a4b;color:#ffe1e6}.entry{display:flex;gap:10px;flex-wrap:wrap}.entry input{flex:1;min-width:170px;background:#0c1425;border:1px solid #435574;color:white;padding:14px;border-radius:12px;outline:none}.entry input:focus{border-color:var(--cyan)}.btn{background:linear-gradient(100deg,#6d5ce7,#258cae);color:white;padding:12px 18px;border-radius:12px;font-weight:800;box-shadow:0 5px 18px #258cae22}.btn:disabled{opacity:.45;cursor:not-allowed}.btn.secondary{background:#263550;border:1px solid #40516e}.btn.danger{background:#512536;border:1px solid #884358}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.tiny{color:var(--muted);font-size:12px}.result{text-align:center;padding:18px 0}.medal{font-size:64px;filter:drop-shadow(0 0 15px #ffd16644)}.scorebig{font-size:48px;font-weight:950;color:var(--gold);text-shadow:0 0 22px #ffd16630}.resultcards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}.resultcard{background:#1a2740;border:1px solid var(--line);padding:15px;border-radius:14px}.resultcard b{display:block;font-size:23px;margin-bottom:4px}.resultcard small{color:var(--muted)}.footer{position:fixed;bottom:0;right:0;padding:8px 13px;color:#8995ad;font-size:10px;letter-spacing:.3px;background:#090d1bd9;border-top-left-radius:10px;z-index:5}.note{color:var(--muted);font-size:11px;line-height:1.6;margin-top:20px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.levels{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}.resultcards{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:460px){.wrap{padding:15px 13px 60px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.game{padding:13px;min-height:145px}.game h3{font-size:14px}.game p{font-size:11px}.choice-grid,.options{grid-template-columns:1fr}.resultcards{gap:6px}.resultcard{padding:10px}.resultcard b{font-size:19px}}
 </style>
 </head>
 <body>
@@ -25,99 +25,199 @@ button,input{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:1160px;
 <div class="hero"><h1>Train your mind.<br><strong>Challenge your limits.</strong></h1><p>Sharpen reasoning, numerical ability and problem-solving with engaging practice inspired by Indian government and competitive examinations.</p></div>
 <div class="section-head"><h2>Choose your challenge</h2><span>10 training arenas</span></div>
 <div class="grid" id="gameGrid"></div>
-<p class="note">Practice questions are generated from reusable patterns and are for learning and entertainment. They are not official exam questions. Take breaks and enjoy steady progress.</p>
+<p class="note">Practice questions are generated for learning and are not official exam questions. Take breaks and enjoy steady progress.</p>
 </section>
 <section id="mode" class="panel hidden">
 <button class="back" onclick="goHome()">← Dashboard</button><h2 id="modeTitle">Choose your game mode</h2><p class="sub">Choose how you want to train. Your session score is temporary and is not saved.</p>
 <div class="choice-grid">
-<button class="choice" onclick="startContinuous()"><span style="font-size:28px">🚀</span><b>Basic → Advanced</b><small>Begin with easier questions. Difficulty increases gradually as you continue. Play at your own pace.</small></button>
-<button class="choice" onclick="showLevels()"><span style="font-size:28px">🎯</span><b>Select category</b><small>Choose Easy, Moderate or Advanced difficulty for this question type.</small></button>
-</div>
-</section>
-<section id="levels" class="panel hidden">
-<button class="back" onclick="showMode()">← Back</button><h2>Select difficulty</h2><p class="sub">Choose the challenge level you want to practise.</p>
-<div class="levels">
+<button class="choice" onclick="startContinuous()"><span style="font-size:28px">🚀</span><b>Basic → Advanced</b><small>Begin with easier questions. Difficulty increases gradually as you continue.</small></button>
+<button class="choice" onclick="showLevels()"><span style="font-size:28px">🎯</span><b>Select category</b><small>Choose Easy, Moderate or Advanced difficulty.</small></button>
+</div></section>
+<section id="levels" class="panel hidden"><button class="back" onclick="showMode()">← Back</button><h2>Select difficulty</h2><p class="sub">Choose your challenge level.</p><div class="levels">
 <button class="level" data-l="Easy" onclick="startCategory('Easy')">🟢<b>Easy</b><small>Build your fundamentals</small></button>
 <button class="level" data-l="Moderate" onclick="startCategory('Moderate')">🟡<b>Moderate</b><small>Strengthen your reasoning</small></button>
-<button class="level" data-l="Advanced" onclick="startCategory('Advanced')">🟣<b>Advanced</b><small>Challenge your problem-solving</small></button>
-</div>
-</section>
-<section id="format" class="panel hidden">
-<button class="back" onclick="showMode()">← Back</button><h2>Choose answer style</h2><p class="sub" id="formatDesc">How would you like to answer?</p>
-<div class="choice-grid">
+<button class="level" data-l="Advanced" onclick="startCategory('Advanced')">🟣<b>Advanced</b><small>Challenge yourself</small></button>
+</div></section>
+<section id="format" class="panel hidden"><button class="back" onclick="showMode()">← Back</button><h2>Choose answer style</h2><p class="sub" id="formatDesc">How would you like to answer?</p><div class="choice-grid">
 <button class="choice" onclick="beginGame('mcq')"><span style="font-size:28px">🔘</span><b>MCQ Challenge</b><small>Choose the correct answer from A, B, C or D.</small></button>
 <button class="choice" id="typedChoice" onclick="beginGame('typed')"><span style="font-size:28px">⌨️</span><b>Type your answer</b><small>Numerical questions only. You get three attempts for each question.</small></button>
-</div>
-</section>
+</div></section>
 <section id="play" class="panel hidden">
-<div class="toolbar"><div class="statrow"><div class="stat">SCORE <b id="score">0</b></div><div class="stat">CORRECT <b id="correct">0</b></div><div class="stat">LEVEL <b id="levelName">Easy</b></div></div><button class="btn danger" onclick="finishGame()">Ⅱ Pause & view result</button></div>
+<div class="toolbar"><div class="statrow"><div class="stat">SCORE <b id="score">0</b></div><div class="stat">CORRECT <b id="correct">0</b></div><div class="stat">STREAK <b id="streak">0</b></div><div class="stat">LEVEL <b id="levelName">Easy</b></div></div><button class="btn danger" onclick="finishGame()">Ⅱ Pause & view result</button></div>
 <div class="tiny" id="gameLabel"></div><div class="progress"><span id="progress"></span></div>
 <div class="qbox"><div class="qmeta" id="qmeta">QUESTION 01 · EASY</div><div class="question" id="question"></div><div id="answerArea"></div><div id="feedback"></div><div class="actions" id="nextArea"></div></div>
 <div class="note" id="gameHint">Answer carefully. Explanations appear after you submit.</div>
 </section>
-<section id="result" class="panel hidden">
-<button class="back" onclick="goHome()">← Dashboard</button><div class="result"><div class="medal" id="medal">🏆</div><h2 id="resultTitle">Session complete!</h2><div class="scorebig" id="finalScore">0 XP</div><p class="sub" id="resultMessage">Great effort. Keep practising.</p></div>
+<section id="result" class="panel hidden"><button class="back" onclick="goHome()">← Dashboard</button><div class="result"><div class="medal" id="medal">🏆</div><h2 id="resultTitle">Session complete!</h2><div class="scorebig" id="finalScore">0 XP</div><p class="sub" id="resultMessage">Great effort. Keep practising.</p></div>
 <div class="resultcards"><div class="resultcard"><b id="rAnswered">0</b><small>Attempted</small></div><div class="resultcard"><b id="rCorrect">0</b><small>Correct</small></div><div class="resultcard"><b id="rAccuracy">0%</b><small>Accuracy</small></div></div>
 <div class="actions" style="justify-content:center"><button class="btn" onclick="replay()">Play again</button><button class="btn secondary" onclick="goHome()">Dashboard</button></div>
 <p class="note">Awards are session-only celebrations. No name, score, answer history or personal information is stored.</p>
 </section>
-</main>
-</div>
-<div class="footer">Producer - Ansuman13</div>
+</main></div><div class="footer">Producer - Ansuman13</div>
 <script>
 const categories=[
-["Number Series","🔢","Find the rule behind number sequences."],
-["Puzzle Setting IQ","🧩","Solve classic logic and arrangement puzzles."],
-["Colouring IQ","🎨","Reason with colours, patterns and visual rules."],
-["Seating Arrangement","🪑","Solve row and circular seating problems."],
-["Direction Sense","🧭","Track turns, distance and directions."],
-["Blood Relations","👨‍👩‍👧","Understand family relationships."],
-["General Arithmetic","➗","Practise percentages, ratios and arithmetic."],
-["Squares & Cubes","🔷","Build speed with powers, roots and number facts."],
-["Coding-Decoding","🔐","Discover letter and symbol codes."],
-["Odd One Out & Analogy","💡","Test classification and verbal reasoning."]
+["Number Series","🔢","Find the rule behind number sequences."],["Puzzle Setting IQ","🧩","Solve classic logic and arrangement puzzles."],["Colouring IQ","🎨","Reason with colours, patterns and visual rules."],["Seating Arrangement","🪑","Solve row and circular seating problems."],["Direction Sense","🧭","Track turns, distance and directions."],["Blood Relations","👨‍👩‍👧","Understand family relationships."],["General Arithmetic","➗","Practise percentages, ratios and arithmetic."],["Squares & Cubes","🔷","Build speed with powers, roots and number facts."],["Coding-Decoding","🔐","Discover letter and symbol codes."],["Odd One Out & Analogy","💡","Test classification and verbal reasoning."]
 ];
 let selected=null,modeType="continuous",difficulty="Easy",answerMode="mcq",q=null,score=0,correct=0,attempted=0,streak=0,typedTries=0,answered=false,questionNo=0,runDifficulty=1;
+let seenQuestions=new Set();
 const $=id=>document.getElementById(id);
-function renderGrid(){ $("gameGrid").innerHTML=categories.map((c,i)=>`<button class="game" onclick="selectGame(${i})"><span class="emoji">${c[1]}</span><span class="arrow">↗</span><h3>${i+1}. ${c[0]}</h3><p>${c[2]}</p></button>`).join("")}
+function renderGrid(){$("gameGrid").innerHTML=categories.map((c,i)=>`<button class="game" onclick="selectGame(${i})"><span class="emoji">${c[1]}</span><span class="arrow">↗</span><h3>${i+1}. ${c[0]}</h3><p>${c[2]}</p></button>`).join("")}
 function show(id){["home","mode","levels","format","play","result"].forEach(x=>$(x).classList.toggle("hidden",x!==id))}
 function goHome(){show("home");selected=null}
-function selectGame(i){selected=i; $("modeTitle").textContent=categories[i][0];show("mode")}
-function showMode(){show("mode")}
-function showLevels(){show("levels")}
-function showFormat(){ $("formatDesc").textContent=categories[selected][0]+" · "+(modeType==="continuous"?"Progressive difficulty":"Difficulty: "+difficulty);$("typedChoice").style.display=numericCategory(selected)?"block":"none";show("format")}
+function selectGame(i){selected=i;$("modeTitle").textContent=categories[i][0];show("mode")}
+function showMode(){show("mode")}function showLevels(){show("levels")}
+function showFormat(){$("formatDesc").textContent=categories[selected][0]+" · "+(modeType==="continuous"?"Progressive difficulty":"Difficulty: "+difficulty);$("typedChoice").style.display=numericCategory(selected)?"block":"none";show("format")}
 function numericCategory(i){return [0,6,7].includes(i)}
 function startContinuous(){modeType="continuous";difficulty="Easy";showFormat()}
 function startCategory(d){modeType="category";difficulty=d;showFormat()}
-function beginGame(m){answerMode=m;score=0;correct=0;attempted=0;streak=0;typedTries=0;questionNo=0;runDifficulty=1;show("play");nextQuestion()}
+function beginGame(m){answerMode=m;score=0;correct=0;attempted=0;streak=0;typedTries=0;questionNo=0;runDifficulty=1;recentQuestions=[];show("play");nextQuestion()}
 function rand(n){return Math.floor(Math.random()*n)}
 function pick(a){return a[rand(a.length)]}
-function shuffle(a){return a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1])}
-function mcq(prompt,correctAnswer,explain,wrong){let opts=shuffle([String(correctAnswer),...wrong.map(String).filter(x=>String(x)!==String(correctAnswer))].slice(0,4));while(opts.length<4){let v=String(Number(correctAnswer)+rand(19)+1);if(!opts.includes(v))opts.push(v)}return {prompt,opts,correct:opts.indexOf(String(correctAnswer)),explain,numeric:false}}
+function shuffle(a){let b=[...a];for(let i=b.length-1;i>0;i--){let j=rand(i+1);[b[i],b[j]]=[b[j],b[i]]}return b}
+function mcq(prompt,correctAnswer,explain,wrong=[]){
+ let answer=String(correctAnswer),pool=[answer,...wrong.map(String).filter(x=>x!==answer)];
+ let filler=1;while(new Set(pool).size<4){let candidate=String(Number(answer)+filler);if(!pool.includes(candidate))pool.push(candidate);filler++}
+ let opts=shuffle([...new Set(pool)].slice(0,4));
+ return {prompt,opts,correct:opts.indexOf(answer),explain,numeric:false};
+}
 function numeric(prompt,ans,explain){return {prompt,answer:Number(ans),explain,numeric:true}}
 function makeQuestion(cat,d){
-let hard=d==="Advanced"||(modeType==="continuous"&&runDifficulty>=3),med=d==="Moderate"||(modeType==="continuous"&&runDifficulty===2);
-let n=()=>rand(hard?30:med?18:10)+ (hard?15:med?5:1);
-switch(cat){
-case 0:{let a=hard?rand(8)+2:med?rand(6)+2:rand(5)+2;let start=rand(9)+1,seq=[start];for(let i=1;i<5;i++)seq.push(seq[i-1]+a+(hard?i:0));return numeric(`Find the next number:\n${seq.join(", ")}, ?`,seq[4]+a+(hard?5:0),"Identify the differences between consecutive terms and continue the same pattern.") .numeric && (hard?{prompt:`Find the next number:\n${seq.join(", ")}, ?`,answer:seq[4]+a+5,explain:"The differences increase by one each time, so add the next difference.",numeric:true}:{prompt:`Find the next number:\n${seq.join(", ")}, ?`,answer:seq[4]+a,explain:"The sequence increases by a constant difference each time.",numeric:true})}
-case 1:{let total=hard?rand(8)+12:med?rand(7)+8:rand(5)+5;let remain=rand(total-2)+2;return mcq(`A box contains ${total} balls. All except ${remain} are removed. How many remain?`,remain,"“All except” means the stated number remains.",[total-remain,total,remain+1])}
-case 2:{let colors=["Red","Blue","Green","Yellow","Purple"];let a=pick(colors),b=pick(colors.filter(x=>x!==a));return mcq(`A repeating colour pattern is:\n${a}, ${b}, ${a}, ${b}, ${a}, ?`,b,"The two colours alternate, so the next colour is "+b+".",[a,pick(colors.filter(x=>x!==a&&x!==b)), "None"])}
-case 3:{let pos=rand(4)+1;let names=["Asha","Bina","Charu","Diya","Esha"];let p=shuffle(names.slice(0,4));let left=rand(3);return mcq(`${p[0]}, ${p[1]}, ${p[2]} and ${p[3]} sit in a row facing north. ${p[0]} is to the left of ${p[1]}. ${p[1]} is to the left of ${p[2]}. Who is at the far right if ${p[3]} is placed after ${p[2]}?`,p[3],"The stated order places the fourth person at the far right.",[p[0],p[1],p[2]])}
-case 4:{let dir=["North","East","South","West"],turn=rand(3)+1,dist=rand(8)+2;let start=dir[rand(4)],end=dir[(dir.indexOf(start)+turn)%4];return mcq(`A person faces ${start} and turns ${turn===1?"right":turn===2?"around": "left"} by ${turn===2?"180°":"90°"}. Which direction are they facing?`,turn===2?dir[(dir.indexOf(start)+2)%4]:turn===1?dir[(dir.indexOf(start)+1)%4]:dir[(dir.indexOf(start)+3)%4],"A right turn is clockwise; a left turn is anticlockwise.",dir.filter(x=>x!==(turn===2?dir[(dir.indexOf(start)+2)%4]:turn===1?dir[(dir.indexOf(start)+1)%4]:dir[(dir.indexOf(start)+3)%4])).slice(0,3))}
-case 5:{let rel=pick([{q:"Ravi is the son of Meena. Meena is the sister of Karan. How is Karan related to Ravi?",a:"Maternal uncle",w:["Brother","Father","Grandfather"],e:"Meena is Ravi's mother and Karan is her brother, so Karan is Ravi's maternal uncle."},{q:"P is the mother of Q. Q is the father of R. How is P related to R?",a:"Grandmother",w:["Aunt","Sister","Mother"],e:"P is Q's mother and Q is R's father, making P R's grandmother."},{q:"A is the brother of B. B is the daughter of C. How is A related to C?",a:"Son",w:["Father","Uncle","Grandfather"],e:"A and B are siblings; if B is C's daughter, A is C's son."}]);return mcq(rel.q,rel.a,rel.e,rel.w)}
-case 6:{if(hard){let a=rand(90)+20,b=rand(40)+10;return numeric(`A value of ₹${a} is increased by ${b}%. Find the new value.`,+(a*(1+b/100)).toFixed(2),"New value = original × (1 + rate/100).")}if(med){let a=(rand(8)+2)*5,b=(rand(8)+2)*5;return numeric(`A sum of ${a*10} is divided in the ratio ${a}:${b}. Find the first share.`,+(a*10*a/(a+b)).toFixed(2),"First share = total × first ratio part ÷ sum of ratio parts.")}let a=rand(30)+10,b=rand(30)+10;return numeric(`Calculate: ${a} + ${b} × 2`,a+b*2,"Use order of operations: multiplication before addition.")}
-case 7:{let a=rand(hard?18:med?14:10)+2;let cube=hard&&rand(2)===1;let power=cube?3:2;let ans=power===3?a*a*a:a*a;return numeric(`Calculate: ${a}${power===3?"³":"²"}`,ans,power===3?"Cube means multiply the number by itself three times.": "Square means multiply the number by itself.")}
-case 8:{let word=pick(["CAT","DOG","SUN","MAP","PEN"]),shift=hard?3:med?2:1,code=word.split("").map(c=>String.fromCharCode(65+(c.charCodeAt(0)-65+shift)%26)).join("");return mcq(`If each letter is moved ${shift} place(s) forward in the alphabet, how is ${word} coded?`,code,"Move each letter forward by the stated number of places.",[word.split("").reverse().join(""),word,code.slice(1)+code[0]])}
-default:{let a=rand(20)+2,b=rand(20)+2;return mcq(`Which number is the odd one out?`,String(a*a),`The other choices are distractors; ${a*a} is the selected square number.`,[String(a*a+1),String(a*a+2),String(a*a+3)])}
+ let hard=d==="Advanced"||(modeType==="continuous"&&runDifficulty>=3),med=d==="Moderate"||(modeType==="continuous"&&runDifficulty===2);
+ switch(cat){
+ case 0:{
+  let family=rand(7),start,seq=[],ans,step;
+  if(family===0){start=rand(90)+5;step=rand(18)+2;seq=[start];for(let i=1;i<5;i++)seq.push(seq[i-1]+step);ans=seq[4]+step;}
+  else if(family===1){start=rand(8)+2;step=rand(5)+2;seq=[start];for(let i=1;i<5;i++)seq.push(seq[i-1]*step);ans=seq[4]*step;}
+  else if(family===2){start=rand(30)+5;step=rand(10)+2;seq=[start];for(let i=1;i<5;i++)seq.push(seq[i-1]+step*i);ans=seq[4]+step*5;}
+  else if(family===3){start=rand(15)+2;seq=[start];for(let i=1;i<5;i++)seq.push(seq[i-1]+(i*2+1));ans=seq[4]+11;}
+  else if(family===4){start=rand(30)+50;step=rand(8)+2;seq=[start];for(let i=1;i<5;i++)seq.push(seq[i-1]-step);ans=seq[4]-step;}
+  else if(family===5){start=rand(8)+2;seq=[start];for(let i=1;i<5;i++)seq.push(seq[i-1]+i*i);ans=seq[4]+25;}
+  else{start=rand(12)+2;seq=[start];for(let i=1;i<5;i++)seq.push(seq[i-1]*2+1);ans=seq[4]*2+1;}
+  return numeric(`Find the next number:\\n${seq.join(", ")}, ?`,ans,"Find the pattern in the differences or multiplication and continue it.");
+ }
+ case 1:{
+  let type=rand(6),n=rand(35)+8;
+  if(type===0){let remain=rand(n-2)+2;return mcq(`A box contains ${n} balls. All except ${remain} are removed. How many remain?`,remain,"“All except” means the stated number remains.",[n-remain,n,remain+1]);}
+  if(type===1){let people=rand(7)+3,h=people*(people-1)/2;return mcq(`If ${people} people each shake hands with every other person once, how many handshakes occur?`,h,"Use n × (n − 1) ÷ 2.",[people*(people-1),people+1,h+people]);}
+  if(type===2){let days=rand(25)+5,names=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],today=rand(7),ans=(today+days)%7;return mcq(`If today is ${names[today]}, what day will it be after ${days} days?`,names[ans],"Count the days modulo 7.",names.filter(x=>x!==names[ans]).slice(0,3));}
+  if(type===3){let cows=rand(9)+1,goats=rand(9)+1,ans=(cows+goats)*4;return mcq(`A farmer has ${cows} cows and ${goats} goats. How many legs are there altogether?`,ans,"Each cow and goat has four legs.",[ans-4,ans+4,cows+goats]);}
+  if(type===4){let rows=rand(12)+2,seats=rand(8)+2;return mcq(`A hall has ${rows} rows with ${seats} chairs in each row. How many chairs are there?`,rows*seats,"Multiply rows by chairs in each row.",[rows+seats,rows*seats+rows,rows*seats-1]);}
+  let n1=rand(20)+5,n2=rand(20)+5,x=rand(8)+2,ans=x*n1+n2;return mcq(`A number is multiplied by ${n1} and then ${n2} is added. If the starting number is ${x}, what is the result?`,ans,"Multiply first, then add the second number.",[ans+n1,ans-n2,ans+1]);
+ }
+ case 2:{
+  let colors=["Red","Blue","Green","Yellow","Purple","Orange","Pink","White","Black","Brown"],type=rand(4);
+  if(type===0){let x=pick(colors),y=pick(colors.filter(c=>c!==x));return mcq(`Complete the pattern:\\n${x}, ${y}, ${x}, ${y}, ${x}, ?`,y,"The two colours alternate.",[x,...shuffle(colors.filter(c=>c!==x&&c!==y)).slice(0,2)]);}
+  if(type===1){let x=pick(colors),y=pick(colors.filter(c=>c!==x)),z=pick(colors.filter(c=>c!==x&&c!==y));return mcq(`Complete the repeating pattern:\\n${x}, ${y}, ${z}, ${x}, ${y}, ?`,z,"The pattern repeats after three colours.",[x,y,pick(colors.filter(c=>![x,y,z].includes(c)))]);}
+  if(type===2){let x=pick(colors),y=pick(colors.filter(c=>c!==x));return mcq(`A sequence alternates ${x} and ${y}, starting with ${x}. What is the 10th colour?`,y,"Even positions contain the second colour.",[x,...shuffle(colors.filter(c=>c!==x&&c!==y)).slice(0,2)]);}
+  let x=pick(colors),y=pick(colors.filter(c=>c!==x));return mcq(`A design repeats two ${x} tiles followed by one ${y} tile. What is the 9th tile?`,y,"Positions 3, 6 and 9 are the third tile in each group.",[x,...shuffle(colors.filter(c=>c!==x&&c!==y)).slice(0,2)]);
+ }
+ case 3:{
+  let names=shuffle(["Asha","Bina","Charu","Diya","Esha","Farah"]).slice(0,4);
+  return mcq(`${names[0]}, ${names[1]}, ${names[2]} and ${names[3]} sit in a row facing north. ${names[0]} is to the left of ${names[1]}, ${names[1]} is to the left of ${names[2]}, and ${names[2]} is to the left of ${names[3]}. Who is at the far right?`,names[3],"The clues establish the left-to-right order, so the last person is at the far right.",names.slice(0,3));
+ }
+ case 4:{
+  let dirs=["North","East","South","West"],start=pick(dirs),turn=rand(3),word=["right","around","left"][turn],steps=[1,2,3][turn],answer=dirs[(dirs.indexOf(start)+steps)%4];
+  return mcq(`A person faces ${start} and turns ${word} (${turn===1?"180°":"90°"}). Which direction are they facing?`,answer,"A right turn is clockwise; a left turn is anticlockwise. An about-turn is 180°.",dirs.filter(x=>x!==answer));
+ }
+ case 5:{
+  let relations=[
+   {q:"Ravi is the son of Meena. Meena is the sister of Karan. How is Karan related to Ravi?",a:"Maternal uncle",w:["Brother","Father","Grandfather"],e:"Meena is Ravi's mother and Karan is her brother, so Karan is Ravi's maternal uncle."},
+   {q:"P is the mother of Q. Q is the father of R. How is P related to R?",a:"Grandmother",w:["Aunt","Sister","Mother"],e:"P is Q's mother and Q is R's father, making P R's grandmother."},
+   {q:"A is the brother of B. B is the daughter of C. How is A related to C?",a:"Son",w:["Father","Uncle","Grandfather"],e:"A and B are siblings; A is C's son."},
+   {q:"M is the father of N. N is the sister of O. How is M related to O?",a:"Father",w:["Uncle","Brother","Grandfather"],e:"N and O are siblings, so their father M is also O's father."},
+   {q:"T is the daughter of S. S is the son of R. How is R related to T?",a:"Grandparent",w:["Uncle","Brother","Parent"],e:"R is the parent of S, and S is T's parent; therefore R is T's grandparent."}
+  ];let r=pick(relations);return mcq(r.q,r.a,r.e,r.w);
+ }
+ case 6:{
+  let type=rand(6),a,b;
+  if(type===0){a=rand(180)+20;b=pick([5,10,12,15,20,25,30,40,50]);return numeric(`A value of ₹${a} is increased by ${b}%. Find the new value.`,+(a*(1+b/100)).toFixed(2),"New value = original × (1 + rate/100).");}
+  if(type===1){a=(rand(15)+5)*10;b=rand(8)+2;let c=rand(8)+2;return numeric(`A sum of ${a} is divided in the ratio ${b}:${c}. Find the first share.`,+(a*b/(b+c)).toFixed(2),"First share = total × first ratio part ÷ total ratio parts.");}
+  if(type===2){a=rand(90)+10;b=rand(90)+10;return numeric(`Calculate: ${a} + ${b} × 2`,a+b*2,"Use multiplication before addition.");}
+  if(type===3){a=rand(30)+5;b=rand(20)+2;return numeric(`What is ${a}% of ${b*10}?`,a*b/10,"Percentage means per hundred.");}
+  if(type===4){a=rand(25)+5;b=rand(25)+5;return numeric(`An item costs ₹${a*10} and sells for ₹${(a+b)*10}. Find the profit.`,b*10,"Profit = selling price − cost price.");}
+  a=rand(15)+5;b=rand(15)+5;let c=rand(15)+5;return numeric(`Find the average of ${a}, ${b} and ${c}.`,(a+b+c)/3,"Average = sum of values divided by the number of values.");
+ }
+ case 7:{
+  let type=rand(4),a=rand(hard?28:med?20:14)+2;
+  if(type===0)return numeric(`Calculate: ${a}²`,a*a,"Square means multiply the number by itself.");
+  if(type===1)return numeric(`Calculate: ${a}³`,a*a*a,"Cube means multiply the number by itself three times.");
+  if(type===2){let n=a*a;return mcq(`What is the square root of ${n}?`,a,"The square root multiplied by itself gives the original number.",[a+1,Math.max(1,a-1),a+2]);}
+  let n=a*a*a;return mcq(`What is the cube root of ${n}?`,a,"The cube root multiplied by itself three times gives the original number.",[a+1,Math.max(1,a-1),a+2]);
+ }
+ case 8:{
+  let word=pick(["CAT","DOG","SUN","MAP","PEN","BOX","HAT","CUP","FAN","BUS","CAR","JAM","KEY","TOP","RED","ANT","FOX","OWL","BAT","NET","COW","PIG"]),shift=hard?3:med?2:1;
+  let code=word.split("").map(c=>String.fromCharCode(65+(c.charCodeAt(0)-65+shift)%26)).join("");
+  return mcq(`If each letter is moved ${shift} place(s) forward in the alphabet, how is ${word} coded?`,code,"Move each letter forward by the stated number of places.",[word.split("").reverse().join(""),word,code.slice(1)+code[0]]);
+ }
+ default:{
+  let a=rand(18)+3,correctAnswer=a*a,wrong=[correctAnswer+1,correctAnswer+2,a*a*a];
+  return mcq(`Which number is the odd one out? Choose the perfect square.`,correctAnswer,`${correctAnswer} is a perfect square because ${a} × ${a} = ${correctAnswer}.`,wrong);
+ }
+ }
 }
+function makeUniqueQuestion(cat,d){
+ let candidate=null;
+ // Keep every prompt seen in this game session, not only the last few questions.
+ for(let tries=0;tries<300;tries++){
+  candidate=makeQuestion(cat,d);
+  let key=(cat+"|"+candidate.prompt).replace(/\s+/g," ").trim().toLowerCase();
+  if(!seenQuestions.has(key)){seenQuestions.add(key);return candidate}
+ }
+ // Extremely rare fallback: make the prompt distinct instead of silently repeating it.
+ candidate.prompt += `\\n(Practice variation ${questionNo+1})`;
+ seenQuestions.add((cat+"|"+candidate.prompt).replace(/\s+/g," ").trim().toLowerCase());
+ return candidate;
 }
-function nextQuestion(){questionNo++;answered=false;typedTries=0;let d=modeType==="continuous"?(runDifficulty===1?"Easy":runDifficulty===2?"Moderate":"Advanced"):difficulty;q=makeQuestion(selected,d);$("score").textContent=score;$("correct").textContent=correct;$("levelName").textContent=d;$("gameLabel").textContent=categories[selected][0]+" · "+(modeType==="continuous"?"PROGRESSIVE MODE":difficulty.toUpperCase())+" · "+(answerMode==="mcq"?"MCQ":"TYPE ANSWER");$("qmeta").textContent="QUESTION "+String(questionNo).padStart(2,"0")+" · "+d.toUpperCase();$("question").textContent=q.prompt;$("feedback").innerHTML="";$("nextArea").innerHTML="";$("progress").style.width=(modeType==="continuous"?Math.min(100,runDifficulty*25):100)+"%";renderAnswer()}
-function renderAnswer(){if(answerMode==="mcq"){let opts=q.opts||[];$("answerArea").innerHTML='<div class="options">'+opts.map((o,i)=>`<button class="opt" onclick="choose(${i})"><b>${"ABCD"[i]}.</b> &nbsp;${o}</button>`).join("")+'</div>'}else{$("answerArea").innerHTML=`<div class="entry"><input id="typedInput" inputmode="decimal" placeholder="Type numerical answer" autocomplete="off"><button class="btn" onclick="submitTyped()">Submit</button></div><p class="tiny" id="tries">Attempts remaining: 3</p>`;$("typedInput").addEventListener("keydown",e=>{if(e.key==="Enter")submitTyped()})}}
+function nextQuestion(){
+ questionNo++;answered=false;typedTries=0;
+ let d=modeType==="continuous"?(runDifficulty===1?"Easy":runDifficulty===2?"Moderate":"Advanced"):difficulty;
+ q=makeUniqueQuestion(selected,d);
+ // Important: numeric questions must become four-option MCQs whenever MCQ mode is selected.
+ if(answerMode==="mcq"&&q.numeric){
+  let answer=q.answer,delta=Math.max(1,Math.round(Math.abs(answer)*0.1)||1);
+  q=mcq(q.prompt,answer,q.explain,[answer+delta,answer-delta,answer+delta*2]);
+ }
+ $("score").textContent=score;$("correct").textContent=correct;$("streak").textContent=streak;$("levelName").textContent=d;
+ $("gameLabel").textContent=categories[selected][0]+" · "+(modeType==="continuous"?"PROGRESSIVE MODE":difficulty.toUpperCase())+" · "+(answerMode==="mcq"?"MCQ":"TYPE ANSWER");
+ $("qmeta").textContent="QUESTION "+String(questionNo).padStart(2,"0")+" · "+d.toUpperCase();
+ $("question").textContent=q.prompt;$("feedback").innerHTML="";$("nextArea").innerHTML="";
+ $("progress").style.width=(modeType==="continuous"?Math.min(100,runDifficulty*20):({"Easy":33,"Moderate":66,"Advanced":100}[difficulty]))+"%";
+ renderAnswer();
+}
+function renderAnswer(){
+ if(answerMode==="mcq"){
+  $("answerArea").innerHTML='<div class="options">'+q.opts.map((o,i)=>`<button class="opt" onclick="choose(${i})"><span class="letter">${"ABCD"[i]}</span><span>${o}</span></button>`).join("")+'</div>';
+ }else{
+  $("answerArea").innerHTML=`<div class="entry"><input id="typedInput" inputmode="decimal" placeholder="Type numerical answer" autocomplete="off"><button class="btn" onclick="submitTyped()">Submit</button></div><p class="tiny" id="tries">Attempts remaining: 3</p>`;
+  $("typedInput").addEventListener("keydown",e=>{if(e.key==="Enter")submitTyped()});
+ }
+}
 function showFeedback(ok,msg){$("feedback").innerHTML=`<div class="feedback ${ok?"":"bad"}"><b>${ok?"✓ Correct!":"Not quite."}</b><br>${msg}</div>`}
-function afterAnswer(ok,explanation){if(ok){correct++;streak++;score+=modeType==="continuous"?10+Math.min(runDifficulty*2,20):difficulty==="Advanced"?20:difficulty==="Moderate"?15:10; if(modeType==="continuous"&&questionNo%4===0)runDifficulty=Math.min(5,runDifficulty+1)}else streak=0;attempted++;$("score").textContent=score;$("correct").textContent=correct;showFeedback(ok,explanation);$("answerArea").querySelectorAll("button,input").forEach(x=>x.disabled=true);$("nextArea").innerHTML='<button class="btn" onclick="nextQuestion()">Next question →</button>'}
-function choose(i){if(answered)return;answered=true;let ok=i===q.correct;document.querySelectorAll(".opt").forEach((b,j)=>{if(j===q.correct)b.classList.add("correct");if(j===i&&!ok)b.classList.add("wrong")});afterAnswer(ok,`Correct answer: ${q.opts[q.correct]}. ${q.explain}`)}
-function submitTyped(){if(answered)return;let v=$("typedInput").value.trim();if(!v)return;let n=Number(v);if(!Number.isFinite(n))return;typedTries++;let ok=Math.abs(n-q.answer)<0.011;if(ok){answered=true;afterAnswer(true,`Correct answer: ${q.answer}. ${q.explain}`)}else if(typedTries>=3){answered=true;afterAnswer(false,`The correct answer is ${q.answer}. ${q.explain}`)}else{$("tries").textContent=`Incorrect. Attempts remaining: ${3-typedTries}`;$("typedInput").value="";$("typedInput").focus()}}
-function finishGame(){show("result");let acc=attempted?Math.round(correct/attempted*100):0;let award=score>=200?"🏆":score>=80?"🥇":score>=30?"🥈":"🌟";$("medal").textContent=award;$("resultTitle").textContent=score>=200?"Outstanding brain workout!":score>=80?"Great progress!":"Session complete!";$("finalScore").textContent=score+" XP";$("resultMessage").textContent=attempted?`You completed ${attempted} question${attempted===1?"":"s"} in ${categories[selected][0]}. Keep practising to strengthen your skills.`:"You ended the session before attempting a question. Start again whenever you're ready.";$("rAnswered").textContent=attempted;$("rCorrect").textContent=correct;$("rAccuracy").textContent=acc+"%"}
+function afterAnswer(ok,explanation){
+ if(ok){correct++;streak++;score+=(modeType==="continuous"?10+Math.min(runDifficulty*2,20):difficulty==="Advanced"?20:difficulty==="Moderate"?15:10);if(modeType==="continuous"&&questionNo%4===0)runDifficulty=Math.min(5,runDifficulty+1)}
+ else{streak=0}
+ attempted++;$("score").textContent=score;$("correct").textContent=correct;$("streak").textContent=streak;
+ showFeedback(ok,explanation);$("answerArea").querySelectorAll("button,input").forEach(x=>x.disabled=true);
+ $("nextArea").innerHTML='<button class="btn" onclick="nextQuestion()">Next question →</button>';
+}
+function choose(i){
+ if(answered)return;answered=true;let ok=i===q.correct;
+ document.querySelectorAll(".opt").forEach((b,j)=>{if(j===q.correct)b.classList.add("correct");if(j===i&&!ok)b.classList.add("wrong")});
+ afterAnswer(ok,`Correct answer: ${q.opts[q.correct]}. ${q.explain}`);
+}
+function submitTyped(){
+ if(answered)return;let v=$("typedInput").value.trim();if(!v)return;let n=Number(v);if(!Number.isFinite(n))return;
+ typedTries++;let ok=Math.abs(n-q.answer)<0.011;
+ if(ok){answered=true;afterAnswer(true,`Correct answer: ${q.answer}. ${q.explain}`)}
+ else if(typedTries>=3){answered=true;afterAnswer(false,`The correct answer is ${q.answer}. ${q.explain}`)}
+ else{$("tries").textContent=`Incorrect. Attempts remaining: ${3-typedTries}`;$("typedInput").value="";$("typedInput").focus()}
+}
+function finishGame(){
+ show("result");let acc=attempted?Math.round(correct/attempted*100):0,award=score>=200?"🏆":score>=80?"🥇":score>=30?"🥈":"🌟";
+ $("medal").textContent=award;$("resultTitle").textContent=score>=200?"Outstanding brain workout!":score>=80?"Great progress!":"Session complete!";
+ $("finalScore").textContent=score+" XP";$("resultMessage").textContent=attempted?`You completed ${attempted} question${attempted===1?"":"s"} in ${categories[selected][0]}. Keep practising to strengthen your skills.`:"You ended the session before attempting a question. Start again whenever you're ready.";
+ $("rAnswered").textContent=attempted;$("rCorrect").textContent=correct;$("rAccuracy").textContent=acc+"%";
+}
 function replay(){showFormat()}
 renderGrid();show("home");
 </script>
